@@ -1,5 +1,7 @@
 # SpecShield
 
+Global South AI Safety Hackathon 2026 (Placed among the top submissions)
+
 A **structural trusted monitor** for tool-using AI agents. Instead of reading an
 action's text (like an LLM monitor), SpecShield authorizes each proposed tool call
 from *typed fields, dataflow taint, and the provenance of any "approval"* — making it
